@@ -1,0 +1,28 @@
+{
+  "main": "src-worker/index.js",
+  "compatibility_date": "2023-05-22",
+  "site": {
+    "bucket": "./dist-worker"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "env": {
+    "production": {
+      "name": "players",
+      "route": "players.bannerse.com/*",
+      "vars": {
+        "DEBUG": 1,
+        "CACHE_TTL": 86400
+      }
+    },
+    "development": {
+      "name": "development-players",
+      "route": "development-players.bannerse.com/*",
+      "vars": {
+        "DEBUG": 2,
+        "CACHE_TTL": 1
+      }
+    }
+  }
+}

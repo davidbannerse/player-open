@@ -1,0 +1,86 @@
+{
+  "name": "bannerse-player",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "dev": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@formkit/auto-animate": "^0.8.2",
+    "@gtm-support/vue-gtm": "^3.1.0",
+    "@stripe/stripe-js": "^3.5.0",
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/postcss": "^4.1.8",
+    "@tanstack/vue-query": "^5.80.6",
+    "@tanstack/vue-query-devtools": "^5.80.6",
+    "@unhead/vue": "^1.11.20",
+    "axios": "^1.7.2",
+    "browser-image-compression": "^2.0.2",
+    "core-js": "^3.8.3",
+    "mitt": "^3.0.1",
+    "pinia": "^2.3.1",
+    "pinia-plugin-persistedstate": "^4.2.0",
+    "posthog-js": "^1.231.0",
+    "register-service-worker": "^1.7.2",
+    "smucio-stream-entities": "github:Bannerse-OU/smuc.io-stream-entities#2.9.0",
+    "smucio-ws-client": "github:Bannerse-OU/smuc.io-ws-client#1.6.0",
+    "uuid": "^11.1.0",
+    "vue": "^3.4.27",
+    "vue-router": "^4.4.0",
+    "vue-select": "^4.0.0-beta.6",
+    "vue3-toastify": "^0.2.1",
+    "vuex": "^4.1.0",
+    "websocket": "^1.0.35"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.12.16",
+    "@babel/eslint-parser": "^7.12.16",
+    "@babel/plugin-transform-private-methods": "^7.27.1",
+    "@tailwindcss/postcss7-compat": "^2.2.17",
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-plugin-eslint": "~5.0.0",
+    "@vue/cli-plugin-vuex": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "autoprefixer": "^9.8.8",
+    "babel-plugin-transform-remove-console": "^6.9.4",
+    "cross-env": "^7.0.3",
+    "eslint": "^7.32.0",
+    "eslint-plugin-vue": "^8.0.3",
+    "hls.js": "1.2.1",
+    "html-minifier-terser": "^7.2.0",
+    "plyr": "^3.7.8",
+    "postcss": "^7.0.39",
+    "sass": "^1.85.1",
+    "sass-loader": "^8.0.0",
+    "tailwindcss": "npm:@tailwindcss/postcss7-compat@^2.2.17",
+    "ts-loader": "^9.5.1",
+    "wrangler": "^4.2.0"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true,
+      "browser": true
+    },
+    "extends": [
+      "plugin:vue/vue3-essential",
+      "eslint:recommended"
+    ],
+    "parserOptions": {
+      "parser": "@babel/eslint-parser"
+    },
+    "rules": {}
+  },
+  "eslintIgnore": [
+    "src/dsp.js"
+  ],
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}
